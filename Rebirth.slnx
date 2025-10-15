@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Rebirth.Shared/Rebirth.Shared.csproj" />
+  <Project Path="Rebirth.Web/Rebirth.Web.csproj" />
+  <Project Path="Rebirth/Rebirth.csproj" />
+</Solution>
